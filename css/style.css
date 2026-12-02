@@ -439,7 +439,7 @@ img, video { display: block; max-width: 100%; }
 /* Footer and image preview */
 .site-footer {
   display: grid;
-  grid-template-columns: 1fr minmax(230px, 1.4fr) 1fr;
+  grid-template-columns: 1fr auto;
   align-items: center;
   gap: 20px;
   padding: 20px var(--gutter);
@@ -447,8 +447,7 @@ img, video { display: block; max-width: 100%; }
   color: var(--muted);
   font-size: 10px;
 }
-.footer-brand { justify-self: start; }
-.site-footer p { margin: 0; text-align: center; }
+.site-footer p { margin: 0; text-align: left; }
 .footer-end { color: var(--muted); font: 8px var(--mono); letter-spacing: 0.08em; text-align: right; }
 .media-dialog { width: min(94vw, 1120px); max-width: 1120px; max-height: 94vh; padding: clamp(12px, 2vw, 20px); border: 1px solid var(--rule); background: var(--paper); }
 .media-dialog::backdrop { background: rgb(18 22 30 / 82%); }
