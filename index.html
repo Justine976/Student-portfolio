@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f3ec">
+  <meta name="description" content="A student archive of graphic design, visual studies, classwork, and computer animation practice.">
+  <title>Frame Notes — Student Portfolio</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="./index.html" aria-label="Frame Notes home">
+      <img class="brand-mark" src="assets/logo.svg" alt="">
+      <span class="brand-copy"><strong>Frame Notes</strong><small>Visual practice archive</small></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+      <span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+      <a href="./index.html" data-nav="home">Home</a>
+      <a href="#works" data-nav="works">Archive</a>
+      <a href="#about" data-nav="about">About</a>
+    </nav>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <div class="loading-state" role="status">Opening the archive…</div>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="./index.html" aria-label="Frame Notes home">
+      <img class="brand-mark" src="assets/logo.svg" alt="">
+      <span class="brand-copy"><strong>Frame Notes</strong><small>Visual practice archive</small></span>
+    </a>
+    <p>CS Elective 2 · Computer Animation</p>
+    <span class="footer-end">STUDENT ARCHIVE</span>
+  </footer>
+
+  <dialog class="media-dialog" id="media-dialog" aria-label="Media preview">
+    <form method="dialog"><button class="dialog-close" aria-label="Close media preview">×</button></form>
+    <div class="dialog-media" id="dialog-media"></div>
+    <p class="dialog-caption" id="dialog-caption"></p>
+  </dialog>
+</body>
+</html>
